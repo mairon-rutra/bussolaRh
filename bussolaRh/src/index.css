@@ -36,3 +36,11 @@ body {
     outline: none;
     border-color: var(--azul-claro);
 }
+
+.btn-zoom {
+    transition: transform 0.2s ease;
+}
+
+.btn-zoom:hover {
+    transform: scale(1.04);
+}

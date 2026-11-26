@@ -51,16 +51,40 @@ export default function Dashboard({ user, onNavigate, onLogout }) {
         <section style={{ marginTop: '80px', textAlign: 'center' }}>
           <h2 style={{ fontSize: '2.2rem', marginBottom: '40px', color: 'var(--texto-principal)' }}>Nossos Planos de Contrato</h2>
           <div style={{ display: 'flex', justifyContent: 'center', gap: '30px', flexWrap: 'wrap' }}>
-            <div style={{ backgroundColor: 'var(--bg-card)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '35px 25px', width: '270px' }}>
+            <button
+              type="button"
+              className="btn-zoom"
+              style={{
+                backgroundColor: 'var(--bg-card)',
+                border: '1px solid rgba(255, 255, 255, 0.08)',
+                borderRadius: '12px',
+                padding: '35px 25px',
+                width: '270px',
+                cursor: 'pointer',
+                fontFamily: 'inherit'
+              }}
+            >
               <h3 style={{ color: 'var(--vermelho)', fontSize: '1.6rem', marginTop: 0 }}>Plano Inicial</h3>
               <p style={{ color: 'var(--texto-suave)', lineHeight: 1.5 }}>Ideal para empresas que estão começando e precisam do básico para alavancar.</p>
               <div style={{ color: 'var(--azul-claro)', fontSize: '1.8rem', fontWeight: 'bold', marginTop: '20px' }}>R$ 99<span style={{ fontSize: '1rem' }}>/mês</span></div>
-            </div>
-            <div style={{ backgroundColor: 'var(--bg-card)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '35px 25px', width: '270px' }}>
+            </button>
+            <button
+              type="button"
+              className="btn-zoom"
+              style={{
+                backgroundColor: 'var(--bg-card)',
+                border: '1px solid rgba(255, 255, 255, 0.08)',
+                borderRadius: '12px',
+                padding: '35px 25px',
+                width: '270px',
+                cursor: 'pointer',
+                fontFamily: 'inherit'
+              }}
+            >
               <h3 style={{ color: 'var(--vermelho)', fontSize: '1.6rem', marginTop: 0 }}>Plano Master</h3>
               <p style={{ color: 'var(--texto-suave)', lineHeight: 1.5 }}>O pacote completo com direito a suporte total, uso livre da IA e muito mais encanto.</p>
               <div style={{ color: 'var(--azul-claro)', fontSize: '1.8rem', fontWeight: 'bold', marginTop: '20px' }}>R$ 299<span style={{ fontSize: '1rem' }}>/mês</span></div>
-            </div>
+            </button>
           </div>
         </section>
       </main>
