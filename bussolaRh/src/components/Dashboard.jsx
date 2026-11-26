@@ -1,7 +1,10 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Navbar from './Navbar';
+import ProgramaModal from './ProgramaModal';
 
 export default function Dashboard({ user, onNavigate, onLogout }) {
+  const [modalAberto, setModalAberto] = useState(false);
+
   return (
     <div>
       <Navbar user={user} onNavigate={onNavigate} onLogout={onLogout} />
@@ -20,22 +23,22 @@ export default function Dashboard({ user, onNavigate, onLogout }) {
             
             <div style={{ display: 'flex', flexDirection: 'column', gap: '15px', marginTop: '35px' }}>
               <button 
+                onClick={() => setModalAberto(true)}
+                style={{ padding: '16px 24px', textAlign: 'center', borderRadius: '8px', fontWeight: 600, cursor: 'pointer', border: 'none', fontSize: '1rem', backgroundColor: 'var(--vermelho)', color: '#ffffff' }}
+              >
+                Conheça nosso programa!
+              </button>
+              <button 
                 onClick={() => onNavigate(user ? 'chat' : 'login')}
                 style={{ padding: '16px 24px', textAlign: 'center', borderRadius: '8px', fontWeight: 600, cursor: 'pointer', border: 'none', fontSize: '1rem', backgroundColor: 'var(--azul-claro)', color: '#0f172a' }}
               >
                 Entrar em contato para consulta
               </button>
               <button 
-                onClick={() => alert('Buscando soluções...')}
-                style={{ padding: '16px 24px', textAlign: 'center', borderRadius: '8px', fontWeight: 600, cursor: 'pointer', border: 'none', fontSize: '1rem', backgroundColor: 'var(--vermelho)', color: '#ffffff' }}
-              >
-                Buscar soluções
-              </button>
-              <button 
-                onClick={() => onNavigate(user ? 'chat' : 'login')}
+                onClick={() => alert('Área em construção... \nEstamos sem IA')}
                 style={{ padding: '16px 24px', textAlign: 'center', borderRadius: '8px', fontWeight: 600, cursor: 'pointer', fontSize: '1rem', background: 'transparent', color: 'var(--azul-claro)', border: '2px solid var(--azul-claro)' }}
               >
-                ✨ Utilizar a Inteligência Artificial
+                Utilizar a Inteligência Artificial
               </button>
             </div>
           </div>
@@ -61,6 +64,11 @@ export default function Dashboard({ user, onNavigate, onLogout }) {
           </div>
         </section>
       </main>
+      {/* Componente Modal */}
+      <ProgramaModal 
+        isOpen={modalAberto} 
+        onClose={() => setModalAberto(false)} 
+      />
     </div>
   );
 }
