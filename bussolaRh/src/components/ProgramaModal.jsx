@@ -42,9 +42,9 @@ export default function ProgramaModal({ isOpen, onClose }) {
           padding: '24px 30px',
           borderBottom: '1px solid rgba(255, 255, 255, 0.08)'
         }}>
-          <h2 style={{ margin: 0, color: 'var(--texto-principal)', fontSize: '1.6rem' }}>
+          <h3 style={{ margin: 0, color: 'var(--texto-principal)', fontSize: '1.6rem' }}>
             Conheça Nosso Programa
-          </h2>
+          </h3>
         </div>
 
         {/* Bloco interno do texto com barra de rolagem (Scroll) */}
@@ -61,49 +61,57 @@ export default function ProgramaModal({ isOpen, onClose }) {
               Você pode usar várias tags <p>, <h3>, <ul>, etc.
              ========================================================= */}
 
-          <h1 style={{ color: 'var(--azul-claro)', marginTop: 0 }}>
-            Capitulo 1 (trecho da Bíblia pra testar)
-          </h1>
+          <h2 style={{ color: 'var(--azul-claro)', marginTop: 0 }}>
+            Problema encontrado
+          </h2>
           <p>
-            De onde viemos, por que o mundo é marcado pelo sofrimento e como Deus começou a restaurar a criação? Gênesis é o livro das origens. Ele não responde a essas perguntas com tratados teóricos, mas com narrativas fundamentais sobre Deus, a humanidade e as primeiras alianças.
-
-            No cânone bíblico, Gênesis abre o Pentateuco (a Torá judaica). A tradição judaico-cristã atribui historicamente a redação substancial do livro a Moisés, transmitida durante o êxodo de Israel. Entre os estudiosos contemporâneos, há debate sobre etapas de composição e compilação de tradições orais e escritas ao longo dos séculos. Para os primeiros leitores israelitas, que se preparavam para entrar na terra prometida, o livro cumpria um papel claro: explicar quem era o Deus que os tirou do Egito e qual era a vocação histórica daquela família entre as nações.
-
-            A ideia central de Gênesis é que o Deus criador escolhe intervir em um mundo corrompido pela desobediência humana, elegendo uma família específica para ser o canal de bênção e redenção para toda a terra.
-
-            E abençoarei os que te abençoarem, e amaldiçoarei os que te amaldiçoarem; e em ti serão benditas todas as famílias da terra.
-            Gênesis 12:3 (ACF)
-            Como o livro se divide
-
-            Composto por 50 capítulos, Gênesis se organiza claramente em dois grandes blocos articulados pela expressão hebraica toledot ("esta é a história de..." ou "estas são as gerações de..."), que ocorre dez vezes ao longo do texto:
-
-            1. A história primordial (capítulos 1 a 11): Narrativas que cobrem as origens cósmicas e a humanidade primitiva. Apresenta a criação ordenada por Deus (capítulos 1 e 2), a ruptura do relacionamento com Deus pelo pecado e suas consequências imediatas (capítulos 3 a 5), o dilúvio e o recomeço com Noé (capítulos 6 a 9) e a dispersão dos povos na Torre de Babel (capítulos 10 e 11). A função deste bloco é mostrar a bondade original da criação, a universalidade do mal humano e a necessidade de intervenção divina.
-
-            2. A história patriarcal (capítulos 12 a 50): O foco deixa de ser global e se estreita para uma única linhagem. Este bloco se desdobra em três ciclos biográficos centrais:
-
-            O ciclo de Abraão e Isaque (capítulos 12 a 25): Deus chama Abrão em Harã e estabelece uma aliança incondicional, prometendo terra, descendência numerosa e bênção para todas as famílias da terra. O nascimento de Isaque confirma a fidelidade da promessa contra todas as probabilidades humanas.
-
-            O ciclo de Jacó (capítulos 26 a 36): A promessa passa para Jacó, um filho mais novo marcado por engano e conflito familiar. Em Betel e no vau de Jaboque, Jacó é confrontado por Deus, recebe o nome de Israel e se torna o pai dos doze patriarcas que darão origem às tribos da nação.
-
-            A história de José e a descida ao Egito (capítulos 37 a 50): Vendido pelos irmãos por inveja, José sobe ao poder no Egito pela providência silenciosa de Deus. O bloco explica como a família da promessa sobreviveu à fome e acabou habitando no Egito, preparando o cenário histórico para o livro de Êxodo.
-            O que observar durante a leitura
-
-            Ao ler Gênesis, repare em alguns temas e padrões narrativos que conduzem toda a teologia bíblica:
-
-            A iniciativa da aliança: Deus sempre toma a dianteira. Ele chama, promete, estabelece sinais visíveis (como o arco-íris em Gênesis 9 e a circuncisão em Gênesis 17) e sustenta Seu juramento mesmo diante dos medos, mentiras e infidelidades dos patriarcas.
-
-            A escolha improvável: A cultura do Antigo Oriente Médio privilegiava o primogênito. Em Gênesis, Deus constantemente subverte essa lógica humana: escolhe Abel em vez de Caim, Isaque em vez de Ismael, Jacó em vez de Esaú, Judá e José em vez de Rúben. A bênção não depende de mérito ou costume terreno, mas da graça soberana de Deus.
-
-            A providência oculta: Enquanto nos primeiros capítulos Deus fala de forma direta e dramática, na história de José Ele atua nos bastidores da história humana. O sofrimento, a injustiça e a traição são transformados pelo próprio Deus em preservação de vida, como sintetiza Gênesis 50:20.
-            Por onde começar
-
-            Para compreender a lógica de toda a Escritura, o melhor ponto de partida é o capítulo 1, lendo em sequência até o capítulo 12. Os doze primeiros capítulos formam a moldura de onde brotam todas as alianças do restante da Bíblia.
-
-            Caso precise de uma leitura mais narrativa e contínua sobre a fidelidade divina em meio a crises familiares e perdas, a história de José (capítulos 37 a 50) oferece uma narrativa coesa sobre providência e reconciliação.
-
-            Gênesis responde de onde vem a esperança humana quando o projeto original parece arruinado. O caminho para compreender essa resposta começa nas primeiras palavras do capítulo 1.
+            O turnover (rotatividade de colaboradores) é um dos desafios mais silenciosos e custosos do mercado corporativo moderno. Quando uma empresa perde um funcionário, ela não perde apenas um braço operacional — perdem-se investimento em capacitação, conhecimento de processos e, frequentemente, o clima organizacional da equipe. 
+          </p>
+          <p>
+            Embora grandes corporações contem com departamentos inteiros de RH e ferramentas robustas de inteligência de dados para reter seus talentos, as empresas de pequeno e médio porte (PMEs) costumam ser as mais impactadas pela rotatividade e as menos preparadas para diagnosticá-la e combatê-la a tempo. 
+          </p>
+          
+          <h2 style={{ color: 'var(--azul-claro)', marginTop: 0 }}>
+            Dados e Evidências
+          </h2>
+          <p>
+            O mercado de trabalho brasileiro enfrenta uma crise acelerada de retenção de talentos. 
+            O tempo médio de permanência do trabalhador no mesmo emprego despencou 27% entre 2021 e 2026 (caindo de 25,2 para 18,4 meses). Esse fenômeno atinge níveis críticos em setores operacionais — como no varejo supermercadista (com turnover podendo chegar a 65%) e na agropecuária (superando 50%) — e em regiões com forte presença dessas atividades.
           </p>
 
+          <h3>
+            Gerando impactos como:
+          </h3>
+          <p>
+            <b>- Perda Financeira:</b> Rescisões constantes, custos elevados com novos processos seletivos e gastos frequentes com treinamento. 
+          </p>
+          <p>
+            <b>- Perda Operacional:</b> Queda na produtividade do "chão de loja", desfalque na reposição, piora no atendimento ao cliente e equipes sobrecarregadas. 
+          </p>
+          
+          <h2 style={{ color: 'var(--azul-claro)', marginTop: 0 }}>
+            Público-alvo
+          </h2>
+          <p>
+            O público-alvo da nossa solução é composto por pequenas e médias empresas que enfrentam os custos e os impactos operacionais da alta rotatividade de talentos. Nosso foco está em organizações com estruturas de RH já estabelecidas, mas que lidam com ruídos de comunicação e desalinhamentos de expectativas entre a gestão e as equipes.
+          </p>
+          <p>
+            Atendemos diretamente aos anseios de CEOs, Diretores Executivos e Líderes de RH (CHROs) que buscam estancar a perda de produtividade e os prejuízos financeiros causados pelo turnover constante. Esses decisores enfrentam a insatisfação silenciosa dos colaboradores e precisam de uma ponte estratégica para alinhar a visão da empresa às necessidades reais dos contratados. 
+          </p>
+          <p>
+            Em suma, nosso cliente ideal é a organização que sofre da perda de retenção de talentos constante e procura entender a relação entre contratado e contratante. Focando na área de varejo e departamento, sendo elas empresas de pequeno ou médio porte.
+          </p>
+
+          <h2 style={{ color: 'var(--azul-claro)', marginTop: 0 }}>
+            Solução
+          </h2>
+          <p>
+            Para solucionar esse problema, sugerimos a criação do site Bússola Rh. Por meio dele as organizações podem diagnosticar problemas que aumentam ou causam a alta rotatividade de colaboradores na organização, possibilitando resolução desse problema de forma mais eficiente e com menos custo. Desse modo trabalhamos em conjunto para otimizar custos, melhorar o QVT e o Employer Branding, trazendo uma solução que perdura e beneficia desde os gestores aos clientes.
+          </p>
+          <p>
+            Nossa operação funciona em colaboração com as organizações, por meio de nossas pesquisas de satisfação e dados coletados dentro desse ambiente. Com base nisso, podemos identificar possíveis falhas no relacionamento com os funcionários. Um relatório será encaminhado para a companhia explanando seus déficits, seus pontos para melhora e seus acertos. Após isso um plano será traçado para direcionar seu modo de atuação no âmbito de Recursos Humanos configurando uma mudança no tratamento, relacionamento, integração e treinamento dos associados.
+          </p>
+          
           {/* ========================================================= */}
         </div>
 
