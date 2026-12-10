@@ -18,9 +18,11 @@ export default function Dashboard({ user, onNavigate, onLogout }) {
           <div style={{ flex: 1, minWidth: '300px' }}>
             <h2 style={{ fontSize: '2.4rem', marginTop: 0, color: 'var(--texto-principal)', lineHeight: 1.2 }}>Transformando sua gestão empresarial</h2>
             <p style={{ lineHeight: 1.7, fontSize: '1.05rem', color: 'var(--texto-suave)' }}>
-              Este é um texto de exemplo. Aqui vai entrar a descrição da sua empresa. Você pode explicar os benefícios dos seus serviços e os motivos que fazem vocês serem a melhor escolha para o cliente.
+              Nossa empresa trabalha em parceria com a sua para auxiliar na diminuição do Turnover. Unindo a tecnologia, dados e gestão humanizada para melhorar resultados e otimizar sua estratégia de trabalho. 
             </p>
-            
+            <p style={{ lineHeight: 1.7, fontSize: '1.05rem', color: 'var(--texto-suave)' }}>
+               Como podemos te ajudar?
+            </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '15px', marginTop: '35px' }}>
               <button 
                 onClick={() => setModalAberto(true)}
