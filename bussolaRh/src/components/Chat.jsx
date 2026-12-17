@@ -28,13 +28,21 @@ export default function Chat({ user, onNavigate, onLogout }) {
 
   return (
     <div>
-      <Navbar user={user} onNavigate={onNavigate} onLogout={onLogout} />
+      <Navbar
+        user={user}
+        onNavigate={onNavigate}
+        onLogout={onLogout}
+        showBackArrow
+        onBack={() => onNavigate('dashboard')}
+      />
 
       <div style={{ maxWidth: '800px', margin: '40px auto', padding: '20px' }}>
         <div style={{ backgroundColor: 'var(--bg-card)', borderRadius: '16px', border: '1px solid rgba(255,255,255,0.08)', display: 'flex', flexDirection: 'column', height: '550px', padding: '20px' }}>
-          <h2 style={{ color: 'var(--texto-principal)', marginTop: 0, borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '10px' }}>
-            Chat de Suporte com o Administrador ({user.nome})
-          </h2>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '12px', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '10px' }}>
+            <h2 style={{ color: 'var(--texto-principal)', margin: 0, fontSize: '1.3rem' }}>
+              Chat de Suporte com o Administrador ({user.nome})
+            </h2>
+          </div>
 
           <div style={{ flex: 1, overflowY: 'auto', padding: '10px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
             {messages.length === 0 ? (
