@@ -35,7 +35,12 @@ export default function AdminPanel({ user, onNavigate, onLogout }) {
 
   return (
     <div>
-      <Navbar user={user} onNavigate={onNavigate} onLogout={onLogout} />
+      <Navbar 
+      user={user} 
+      onNavigate={onNavigate} 
+      onLogout={onLogout}
+      showBackArrow
+      onBack={() => onNavigate('dashboard')} />
 
       <div style={{ maxWidth: '1200px', margin: '40px auto', padding: '20px' }}>
         <h2 style={{ color: 'var(--texto-principal)' }}>Painel do Administrador</h2>

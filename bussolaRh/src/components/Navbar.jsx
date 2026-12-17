@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-export default function Navbar({ user, onNavigate, onLogout }) {
+export default function Navbar({ user, onNavigate, onLogout, showBackArrow, onBack }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   return (
@@ -11,9 +11,44 @@ export default function Navbar({ user, onNavigate, onLogout }) {
         borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
         position: 'sticky', top: 0, zIndex: 900
       }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '15px', cursor: 'pointer' }} onClick={() => onNavigate('dashboard')}>
-          <img src="/mini_logo.png" alt="Logo" style={{ width: '40px', height: '40px', borderRadius: '8px', objectFit: 'cover', border: '1px solid rgba(255, 255, 255, 0.1)' }} />
-          <h1 style={{ margin: 0, fontSize: '1.4rem', color: 'var(--texto-principal)' }}>Bússola RH</h1>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+          {showBackArrow && (
+            <button
+              type="button"
+              onClick={onBack ? onBack : () => onNavigate('dashboard')}
+              title="Voltar para o Dashboard"
+              style={{
+                background: 'hsl(218, 58%, 16%)',
+                color: 'rgba(255, 255, 255, 0.8)',
+                border: 'none',
+                borderRadius: '8px',
+                padding: '8px 12px',
+                cursor: 'pointer',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="3.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M19 12H5" />
+                <path d="M11 6l-6 6 6 6" />
+              </svg>
+            </button>
+          )}
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: '15px', cursor: 'pointer' }} onClick={() => onNavigate('dashboard')}>
+            <img src="/mini_logo.png" alt="Logo" style={{ width: '40px', height: '40px', borderRadius: '8px', objectFit: 'cover'}} />
+            <h1 style={{ margin: 0, fontSize: '1.4rem', color: 'var(--texto-principal)' }}>Bússola RH</h1>
+          </div>
         </div>
         
         <button 

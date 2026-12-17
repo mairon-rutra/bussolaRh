@@ -1,9 +1,9 @@
 :root {
     --bg-fundo: #0a192f;
-    --bg-card: #112240;
+    --bg-card: rgb(17, 34, 64);
     --texto-principal: #f8fafc;
     --texto-suave: #94a3b8;
-    --azul-claro: #38bdf8;
+    --azul-claro: rgb(56, 189, 248);
     --vermelho: #ef4444;
     --vermelho-hover: #dc2626;
 }
